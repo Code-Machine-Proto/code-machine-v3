@@ -4,8 +4,8 @@
 
 <h1 style="font-size: 60px;">Guide CodeMachine</h1>
 
-**Version 3.1.0**
-9 septembre 2026
+**Version 3.1.2**
+20 décembre 2026
 
 Geneviève Cyr
 GIGL | Polytechnique Montréal
@@ -23,7 +23,7 @@ N.B. Le masculin est utilisé pour alléger le texte._
 
 ## Pour Windows
 
-1. Aller sur GitHub : [Page GitHub de CodeMachine](https://github.com/Code-Machine-Proto/code-machine-v2)
+1. Aller sur GitHub : [Page GitHub de CodeMachine](https://github.com/Code-Machine-Proto/code-machine-v3)
    <br>
 2. Choisir la version la plus récente (cliquer dessus)
    <p>
@@ -56,11 +56,26 @@ N.B. Le masculin est utilisé pour alléger le texte._
    <img src="docs/assets/guide/CodeMachineSearch.png"  width="350">
    </p>
 
+   
+<br>
+
+> **ATTENTION : Sur Windows, dans certains installations, il faut parfois partir CodeMachine en mode administrateur pour qu'il compile correctement**
+
+Si vous avez l'erreur suivante au moment de la compilation :
+
+<p>
+   <img src="docs/assets/guide/ExecPasAdmin.jpg" width="650">
+</p>
+Il faut repartir CodeMachine en tant qu'administrateur en utilisant le bouton contextuel de la souris.
+<p>
+   <img src="docs/assets/guide/PartirAdmin.png" width="250">
+</p>
+
 <div style="page-break-after: always;"></div>
 
 ## Pour Linux
 
-1. Aller sur GitHub : [Page GitHub de CodeMachine](https://github.com/Code-Machine-Proto/code-machine-v2)
+1. Aller sur GitHub : [Page GitHub de CodeMachine](https://github.com/Code-Machine-Proto/code-machine-v3)
    <br>
 2. Choisir la version la plus récente (cliquer dessus)
    <p>
@@ -80,54 +95,27 @@ N.B. Le masculin est utilisé pour alléger le texte._
    <img src="docs/assets/guide/ExecuterMacA.jpg" width="650">
    </p>
 Sinon, vous pouvez aller **par le CLI**, changer les permissions et partir l’outil comme suit :
-   <p>
-   <img src="docs/assets/guide/ExecuterMacB.jpg" width="650">
-   </p>
+ 
+```bash
+[gigl@localhost Téléchargements]$ chmod 777 CodeMachine-3.1.2-Linux-x86_64.AppImage
+[gigl@localhost Téléchargements]$ ./CodeMachine-3.1.2-Linux-x86_64.AppImage &
+[1] 60577
+```
 
 _Notez que vous pouvez déplacer le .AppImage à l’endroit que vous préférez pour faciliter son accès. Cependant, vous devrez, dans tous les cas, permettre son exécution en changeant ses permissions._
-
-<br>
-
-> **ATTENTION : Sur Windows, dans certains installations, il faut parfois partir CodeMachine en mode administrateur pour qu'il compile correctement**
-
-Si vous avez l'erreur suivante au moment de la compilation :
-
-<p>
-   <img src="docs/assets/guide/ExecPasAdmin.jpg" width="650">
-</p>
-Il faut repartir CodeMachine en tant qu'administrateur en utilisant le bouton contextuel de la souris.
-<p>
-   <img src="docs/assets/guide/PartirAdmin.png" width="250">
-</p>
 
 <div style="page-break-after: always;"></div>
 
 ## Pour MAC
 
-1. Aller sur GitHub : [Page GitHub de CodeMachine](https://github.com/Code-Machine-Proto/code-machine-v2)
+1. Aller sur GitHub : [Page GitHub de CodeMachine](https://github.com/Code-Machine-Proto/code-machine-v3)
 
 2. Choisir la version la plus récente (cliquer dessus)
    <p>
    <img src="docs/assets/guide/Version.png" width="650">
    </p>
 
-3. Choisir l'installeur pour Mac (le même pour toutes les architectures)
-   <p>
-   <img src="docs/assets/guide/mac-github.jpg" width="650">
-   </p>
-
-4. Dans téléchargement, double-cliquer pour partir l'installation et compléter une installation selon le format dmg
-
-### Méthode 2: Installation via Terminal (méthode alternative)
-
-1. Aller sur GitHub : [Page GitHub de CodeMachine](https://github.com/Code-Machine-Proto/code-machine-v2)
-
-2. Choisir la version la plus récente (cliquer dessus)
-   <p>
-   <img src="docs/assets/guide/Version.png" width="650">
-   </p>
-
-3. Choisir l'installeur pour Mac (le même pour toutes les architectures)
+3. Choisir la bonne architecture (celle correspondant à votre ordinateur) et cliquer dessus pour la télécharger
    <p>
    <img src="docs/assets/guide/mac-github.jpg" width="650">
    </p>
@@ -166,7 +154,9 @@ Il faut repartir CodeMachine en tant qu'administrateur en utilisant le bouton co
 
 ### Version
 
-Vous pourrez toujours savoir quelle version vous utilisez en regardant la version à cause de « Code Machine ». Normalement, l’outil fonctionnel devrait avoir une version supérieure ou égale à 25.2.2. Cependant, vous devriez toujours prendre la dernière version sur GitHub et vous pouvez voir les commentaires des modifications faites sur les versions directement dans Git.
+Normalement, vous revriez savoir quelle version vous utilisez en regardant dans le GUI.  L'information n'est pas disponible encore pour la version 3, suivez l'issue suivant : [Issue 57](https://github.com/Code-Machine-Proto/code-machine-v3/issues/57) pour voir l'avancement de cette fonctionnalité.
+
+Dans tous les cas, vous devriez toujours prendre la dernière version sur GitHub et vous pouvez voir les commentaires des modifications faites sur les versions directement dans Git.
 
 ### Architectures
 
@@ -208,6 +198,27 @@ Pour maximiser l’espace disponible selon vos besoins, plusieurs panneaux de l�
 Pour rétablir un panneau réduit, il suffit de cliquer à nouveau sur la flèche (ou sur la bande verticale portant son nom, dans le cas de l’éditeur ou du panneau de droite au complet).
 
 <div style="page-break-after: always;"></div>
+
+
+### Contrôle de l'affichage
+
+### Contrôle de l'affichage
+
+Pour contrôler votre affichage vous pouvez jouer à différents endroits :
+<p>
+<img src="docs/assets/guide/Affichage.jpg" width="95%">
+</p>
+
+1. Zoom de toute la fenêtre (-, %, +) : ajuste l'échelle d'affichage de l'ensemble de l'interface.
+2. Enregistrement du réglage de zoom : sauvegarde le niveau de zoom courant.
+3. Bouton Instructions : affiche les instructions disponibles dans cette architecture.
+4. Bouton thème (clair/sombre) : bascule l'apparence visuelle de l'interface.
+5. Zoom du circuit (-, %, +) : ajuste l'échelle d'affichage du schéma du circuit uniquement.
+6. Barre de redimensionnement verticale : élargit ou rétrécit le panneau de l'éditeur de code.
+7. Barre de redimensionnement verticale : élargit ou rétrécit le panneau mémoire/registres à droite.
+8. Clic molette (bouton du milieu de la souris) : recentre manuellement du schéma du circuit.
+9. Barre de redimensionnement horizontale : défilage de l'affichage dans section REG.
+10. Barre de redimensionnement horizontale : défilage de l'affichage dans MÉMOIRE.
 
 ### Menu du haut (Importer, Sauvegarder, Compiler)
 
@@ -434,8 +445,8 @@ Notez que vous avez accès au code (c’est « open source »), alors vous pou
 | ld ADR      | 0x04XX   | ACC <- Mémoire[ADR]                 |
 | stop        | 0x05XX   | Arrêt du programme                  |
 | br ADR      | 0x07XX   | PC <- ADR                           |
-| brz ADR     | 0x08XX   | ACC = 0 ? PC <- ADR : PC <- PC + 1  |
-| brnz ADR    | 0x09XX   | ACC != 0 ? PC <- ADR : PC <- PC + 1 |
+| brz ADR     | 0x08XX   | (ACC = 0) → PC ← ADR \| (ACC != 0) → PC ← PC + 1  |
+| brnz ADR    | 0x09XX   | (ACC != 0) → PC ← ADR \| (ACC = 0) → PC ← PC + 1 |
 
 ### Opérations ALU
 
@@ -457,12 +468,6 @@ Notez que vous avez accès au code (c’est « open source »), alors vous pou
    <img src="docs/assets/guide/ProcesseurAccMACodeMachine.png" width="800">
    </p>
    
-**Attention:** Une nouvelle instruction (lea) a été ajoutée dans le jeu d'instructions et n'est pas encore représentée dans le schéma de CodeMachine.  Voici ce qu'il manque et sera ajouté éventuellement dans l'interface graphique.
-   <p>
-   <img src="docs/assets/guide/Accumulateur-MA-Lea.png" width="800">
-   </p>
-
-Pour plus de détails, consultez [l'issue #123](https://github.com/Code-Machine-Proto/code-machine-v2/issues/123) sur GitHub.
 
 <div style="page-break-after: always;"></div>
 
@@ -492,8 +497,8 @@ Pour plus de détails, consultez [l'issue #123](https://github.com/Code-Machine-
 | ldi         | 0x0BXX   | ACC <- Mémoire[MA]                  |
 | sti         | 0x0CXX   | Mémoire[MA] <- ACC                  |
 | br ADR      | 0x0DXX   | PC <- ADR                           |
-| brz ADR     | 0x0EXX   | ACC = 0 ? PC <- ADR : PC <- PC + 1  |
-| brnz ADR    | 0x0FXX   | ACC != 0 ? PC <- ADR : PC <- PC + 1 |
+| brz ADR     | 0x0EXX   | (ACC = 0) → PC ← ADR \| (ACC != 0) → PC ← PC + 1  |
+| brnz ADR    | 0x0FXX   | (ACC != 0) → PC ← ADR \| (ACC = 0) → PC ← PC + 1 |
 | shl         | 0x10XX   | ACC <- ACC << 1                     |
 | shr         | 0x11XX   | ACC <- ACC >> 1                     |
 | lea ADR     | 0x12XX   | MA <- ADR                           |
