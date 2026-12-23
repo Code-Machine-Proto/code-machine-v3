@@ -56,7 +56,6 @@ N.B. Le masculin est utilisé pour alléger le texte._
    <img src="docs/assets/guide/CodeMachineSearch.png"  width="350">
    </p>
 
-   
 <br>
 
 > **ATTENTION : Sur Windows, dans certains installations, il faut parfois partir CodeMachine en mode administrateur pour qu'il compile correctement**
@@ -95,7 +94,7 @@ Il faut repartir CodeMachine en tant qu'administrateur en utilisant le bouton co
    <img src="docs/assets/guide/ExecuterMacA.jpg" width="650">
    </p>
 Sinon, vous pouvez aller **par le CLI**, changer les permissions et partir l’outil comme suit :
- 
+
 ```bash
 [gigl@localhost Téléchargements]$ chmod 777 CodeMachine-3.1.2-Linux-x86_64.AppImage
 [gigl@localhost Téléchargements]$ ./CodeMachine-3.1.2-Linux-x86_64.AppImage &
@@ -154,7 +153,7 @@ _Notez que vous pouvez déplacer le .AppImage à l’endroit que vous préférez
 
 ### Version
 
-Normalement, vous revriez savoir quelle version vous utilisez en regardant dans le GUI.  L'information n'est pas disponible encore pour la version 3, suivez l'issue suivant : [Issue 57](https://github.com/Code-Machine-Proto/code-machine-v3/issues/57) pour voir l'avancement de cette fonctionnalité.
+La version que vous utilisez est affichée au bas de la page d'accueil de CodeMachine.
 
 Dans tous les cas, vous devriez toujours prendre la dernière version sur GitHub et vous pouvez voir les commentaires des modifications faites sur les versions directement dans Git.
 
@@ -199,12 +198,12 @@ Pour rétablir un panneau réduit, il suffit de cliquer à nouveau sur la flèch
 
 <div style="page-break-after: always;"></div>
 
-
 ### Contrôle de l'affichage
 
 ### Contrôle de l'affichage
 
 Pour contrôler votre affichage vous pouvez jouer à différents endroits :
+
 <p>
 <img src="docs/assets/guide/Affichage.jpg" width="95%">
 </p>
@@ -436,16 +435,16 @@ Notez que vous avez accès au code (c’est « open source »), alors vous pou
 
 ## Instructions
 
-| Instruction | Encodage | Description                         |
-| ----------- | -------- | ----------------------------------- |
-| add ADR     | 0x00XX   | ACC <- ACC + Mémoire[ADR]           |
-| sub ADR     | 0x01XX   | ACC <- ACC - Mémoire[ADR]           |
-| mul ADR     | 0x02XX   | ACC <- ACC × Mémoire[ADR]           |
-| st ADR      | 0x03XX   | Mémoire[ADR] <- ACC                 |
-| ld ADR      | 0x04XX   | ACC <- Mémoire[ADR]                 |
-| stop        | 0x05XX   | Arrêt du programme                  |
-| br ADR      | 0x07XX   | PC <- ADR                           |
-| brz ADR     | 0x08XX   | (ACC = 0) → PC ← ADR \| (ACC != 0) → PC ← PC + 1  |
+| Instruction | Encodage | Description                                      |
+| ----------- | -------- | ------------------------------------------------ |
+| add ADR     | 0x00XX   | ACC <- ACC + Mémoire[ADR]                        |
+| sub ADR     | 0x01XX   | ACC <- ACC - Mémoire[ADR]                        |
+| mul ADR     | 0x02XX   | ACC <- ACC × Mémoire[ADR]                        |
+| st ADR      | 0x03XX   | Mémoire[ADR] <- ACC                              |
+| ld ADR      | 0x04XX   | ACC <- Mémoire[ADR]                              |
+| stop        | 0x05XX   | Arrêt du programme                               |
+| br ADR      | 0x07XX   | PC <- ADR                                        |
+| brz ADR     | 0x08XX   | (ACC = 0) → PC ← ADR \| (ACC != 0) → PC ← PC + 1 |
 | brnz ADR    | 0x09XX   | (ACC != 0) → PC ← ADR \| (ACC = 0) → PC ← PC + 1 |
 
 ### Opérations ALU
@@ -467,7 +466,7 @@ Notez que vous avez accès au code (c’est « open source »), alors vous pou
    <p>
    <img src="docs/assets/guide/ProcesseurAccMACodeMachine.png" width="800">
    </p>
-   
+
 
 <div style="page-break-after: always;"></div>
 
@@ -481,28 +480,28 @@ Notez que vous avez accès au code (c’est « open source »), alors vous pou
 
 ## Instructions
 
-| Instruction | Encodage | Description                         |
-| ----------- | -------- | ----------------------------------- |
-| add ADR     | 0x00XX   | ACC <- ACC + Mémoire[ADR]           |
-| sub ADR     | 0x01XX   | ACC <- ACC - Mémoire[ADR]           |
-| mul ADR     | 0x02XX   | ACC <- ACC × Mémoire[ADR]           |
-| adda ADR    | 0x03XX   | MA <- MA + Mémoire[ADR]             |
-| suba ADR    | 0x04XX   | MA <- MA - Mémoire[ADR]             |
-| addx        | 0x05XX   | ACC <- ACC + Mémoire[MA]            |
-| subx        | 0x06XX   | ACC <- ACC - Mémoire[MA]            |
-| ld ADR      | 0x07XX   | ACC <- Mémoire[ADR]                 |
-| st ADR      | 0x08XX   | Mémoire[ADR] <- ACC                 |
-| lda ADR     | 0x09XX   | MA <- Mémoire[ADR]                  |
-| sta ADR     | 0x0AXX   | Mémoire[ADR] <- MA                  |
-| ldi         | 0x0BXX   | ACC <- Mémoire[MA]                  |
-| sti         | 0x0CXX   | Mémoire[MA] <- ACC                  |
-| br ADR      | 0x0DXX   | PC <- ADR                           |
-| brz ADR     | 0x0EXX   | (ACC = 0) → PC ← ADR \| (ACC != 0) → PC ← PC + 1  |
+| Instruction | Encodage | Description                                      |
+| ----------- | -------- | ------------------------------------------------ |
+| add ADR     | 0x00XX   | ACC <- ACC + Mémoire[ADR]                        |
+| sub ADR     | 0x01XX   | ACC <- ACC - Mémoire[ADR]                        |
+| mul ADR     | 0x02XX   | ACC <- ACC × Mémoire[ADR]                        |
+| adda ADR    | 0x03XX   | MA <- MA + Mémoire[ADR]                          |
+| suba ADR    | 0x04XX   | MA <- MA - Mémoire[ADR]                          |
+| addx        | 0x05XX   | ACC <- ACC + Mémoire[MA]                         |
+| subx        | 0x06XX   | ACC <- ACC - Mémoire[MA]                         |
+| ld ADR      | 0x07XX   | ACC <- Mémoire[ADR]                              |
+| st ADR      | 0x08XX   | Mémoire[ADR] <- ACC                              |
+| lda ADR     | 0x09XX   | MA <- Mémoire[ADR]                               |
+| sta ADR     | 0x0AXX   | Mémoire[ADR] <- MA                               |
+| ldi         | 0x0BXX   | ACC <- Mémoire[MA]                               |
+| sti         | 0x0CXX   | Mémoire[MA] <- ACC                               |
+| br ADR      | 0x0DXX   | PC <- ADR                                        |
+| brz ADR     | 0x0EXX   | (ACC = 0) → PC ← ADR \| (ACC != 0) → PC ← PC + 1 |
 | brnz ADR    | 0x0FXX   | (ACC != 0) → PC ← ADR \| (ACC = 0) → PC ← PC + 1 |
-| shl         | 0x10XX   | ACC <- ACC << 1                     |
-| shr         | 0x11XX   | ACC <- ACC >> 1                     |
-| lea ADR     | 0x12XX   | MA <- ADR                           |
-| stop        | 0x13XX   | Arrêt du programme                  |
+| shl         | 0x10XX   | ACC <- ACC << 1                                  |
+| shr         | 0x11XX   | ACC <- ACC >> 1                                  |
+| lea ADR     | 0x12XX   | MA <- ADR                                        |
+| stop        | 0x13XX   | Arrêt du programme                               |
 
 ### Opérations ALU
 

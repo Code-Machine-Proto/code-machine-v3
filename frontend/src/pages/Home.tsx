@@ -1,6 +1,7 @@
 import { A } from '@solidjs/router';
 import { For, Show } from 'solid-js';
 import { useTheme } from '@/stores/theme';
+import { version } from '../../package.json';
 
 const processors = [
   {
@@ -150,9 +151,10 @@ export default function Home() {
         </div>
 
         {/* Footer */}
-        <p class="text-main-700 text-xs tracking-wider animate-fade-up" style={{ 'animation-delay': '500ms' }}>
-          Polytechnique Montréal
-        </p>
+        <div class="text-main-center text-xs tracking-wider animate-fade-up" style={{ 'animation-delay': '500ms' }}>
+          <p class="text-main-700">Polytechnique Montréal</p>
+          <p class="mt-1 text-main-600">Version {version}</p>
+        </div>
       </div>
     </div>
   );
