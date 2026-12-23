@@ -100,7 +100,7 @@ export default function Home() {
           >
             Code<span class="text-accent">Machine</span>
           </h1>
-          <p class="text-main-600 text-sm tracking-wide">Simulateur de chemin de données — INF1600</p>
+          <p class="text-main-600 text-sm tracking-wide">Simulateur de processeurs</p>
         </div>
 
         {/* Processor cards */}
@@ -151,7 +151,7 @@ export default function Home() {
         </div>
 
         {/* Footer */}
-        <div class="text-main-center text-xs tracking-wider animate-fade-up" style={{ 'animation-delay': '500ms' }}>
+        <div class="text-center text-xs tracking-wider animate-fade-up" style={{ 'animation-delay': '500ms' }}>
           <p class="text-main-700">Polytechnique Montréal</p>
           <p class="mt-1 text-main-600">Version {version}</p>
         </div>
